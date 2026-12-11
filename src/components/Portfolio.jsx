@@ -2,6 +2,7 @@
 // then maintained by hand.
 import React from 'react';
 import Slot from './Slot.jsx';
+import AiVisuals from './AiVisuals.jsx';
 import slots from '../data/slots.json';
 
 const css = (s) => {
@@ -767,6 +768,7 @@ export default class Portfolio extends React.Component {
 </div>
 </>)}
 </div>
+{full && <AiVisuals lang={LANG} />}
 </section>
 
 <div style={css("max-width:1440px;margin:0 auto;padding:0 var(--g-m)")}>

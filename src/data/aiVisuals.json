@@ -1,0 +1,92 @@
+{
+  "_note": "AI artwork, shown as a sideways-scrolling strip at the end of the work section (home page). Frames in display order. Originals: _incoming/ai-visuals/ (not deployed).",
+  "frames": [
+    {
+      "src": "/ai-visuals/explorations/exploration-03",
+      "w": [
+        800,
+        1600
+      ],
+      "ratio": "1600/897",
+      "alt": {
+        "en": "A white Audi rally car breaks through a cloud of brown dust on a gravel track.",
+        "de": "Ein weißes Audi-Rallyeauto bricht durch eine Wolke aus braunem Staub auf einer Schotterpiste."
+      }
+    },
+    {
+      "src": "/ai-visuals/borjomi/borjomi-keyvisual",
+      "w": [
+        800,
+        1060
+      ],
+      "ratio": "1060/1484",
+      "focus": "50% 45%",
+      "alt": {
+        "en": "A hand holds a chilled glass bottle of Borjomi against backlit vine leaves.",
+        "de": "Eine Hand hält eine beschlagene Glasflasche Borjomi vor Weinlaub im Gegenlicht."
+      },
+      "slot": "a",
+      "size": "side"
+    },
+    {
+      "src": "/ai-visuals/explorations/exploration-01",
+      "w": [
+        800,
+        1456
+      ],
+      "ratio": "1456/816",
+      "focus": "50% 35%",
+      "alt": {
+        "en": "A woman in a dark leather coat on a stairwell, lit in teal at night.",
+        "de": "Eine Frau im dunklen Ledermantel in einem Treppenhaus, nachts in Petrol beleuchtet."
+      },
+      "slot": "b",
+      "size": "wide"
+    },
+    {
+      "src": "/ai-visuals/niedersachsen/niedersachsen-exploration-01",
+      "w": [
+        800,
+        1456
+      ],
+      "ratio": "1456/816",
+      "focus": "60% 40%",
+      "alt": {
+        "en": "A man wearing an industrial exoskeleton at a container port at dusk, cranes blurred behind him.",
+        "de": "Ein Mann mit Industrie-Exoskelett im Containerhafen in der Dämmerung, unscharfe Kräne im Hintergrund."
+      },
+      "slot": "c",
+      "size": "wide"
+    },
+    {
+      "src": "/ai-visuals/borjomi/borjomi-adaptation-01",
+      "w": [
+        800,
+        1045
+      ],
+      "ratio": "1045/1506",
+      "focus": "50% 40%",
+      "alt": {
+        "en": "A bottle of Borjomi with two glasses next to a plate of grapes, apricots, churchkhela and crackers in warm sunlight.",
+        "de": "Eine Flasche Borjomi mit zwei Gläsern neben einem Teller mit Trauben, Aprikosen, Tschurtschchela und Crackern in warmer Sonne."
+      },
+      "slot": "d",
+      "size": "side"
+    },
+    {
+      "src": "/ai-visuals/explorations/exploration-02",
+      "w": [
+        800,
+        1600
+      ],
+      "ratio": "1600/897",
+      "focus": "50% 60%",
+      "alt": {
+        "en": "A classic Fiat 500 drives along a cypress-lined road in Tuscany at sunset.",
+        "de": "Ein klassischer Fiat 500 fährt bei Sonnenuntergang eine Zypressenstraße in der Toskana entlang."
+      },
+      "slot": "e",
+      "size": "full"
+    }
+  ]
+}

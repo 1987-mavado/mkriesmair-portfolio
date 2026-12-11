@@ -5,3 +5,6 @@ dist/
 .DS_Store
 .vercel
 .env*
+
+# Original AI visuals before sorting (kept locally, not deployed)
+_incoming/
