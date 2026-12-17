@@ -31,7 +31,9 @@ let LANG = 'en';
 const T = (s) => { if (LANG !== 'de') return s; const k = s.trim(); return k in DE.ui ? s.replace(k, () => DE.ui[k]) : s; };
 // Case study URLs (same slug in both languages). Opening a case pushes its URL, so the
 // browser's back button closes it and the address can be shared or opened directly.
-export const CASE_SLUGS = { ducati: 'ducati', commerzbank: 'commerzbank-dfb-frauen', o2: 'o2-record-race', bmw2: 'bmw-2', tonline: 't-online', bmw1: 'bmw-1', bmwx4: 'bmw-x4', aokback: 'aok-ruecken', union: 'union-investment', yelp: 'yelp', saturn: 'saturn-tech-nick', db: 'deutsche-bahn' };
+// Commerzbank (#DFBFrauen) is temporarily hidden: its data stays below; to show it again add
+// commerzbank: 'commerzbank-dfb-frauen' here, 'commerzbank' to the order list and to serviceCases.art (seo.ts).
+export const CASE_SLUGS = { ducati: 'ducati', o2: 'o2-record-race', bmw2: 'bmw-2', tonline: 't-online', bmw1: 'bmw-1', bmwx4: 'bmw-x4', aokback: 'aok-ruecken', union: 'union-investment', yelp: 'yelp', saturn: 'saturn-tech-nick', db: 'deutsche-bahn' };
 export const caseUrl = (lang, key) => (lang === 'de' ? '' : '/en') + '/cases/' + CASE_SLUGS[key] + '/';
 const EN = (v) => (LANG === 'de' ? null : 'EN: ' + v);
 const PAT = [[/^Play video: /, 'Video abspielen: '], [/^Play audio: /, 'Audio abspielen: '], [/ — image (\d+) of (\d+)$/, ' — Bild $1 von $2'], [/ — case image/, ' — Case-Bild'], [/ — film (\d+)$/, ' — Film $1']];
@@ -381,7 +383,7 @@ export default class Portfolio extends React.Component {
         quote:'"The goal is to bring these jobs to life and present them as honestly as possible."', quoteBy:'Kerstin Wagner, Head of Talent Acquisition, Deutsche Bahn',
         year:'2018–2020', org:'thjnk Hamburg' }
     ];
-    const order = this.props.caseKeys || ['ducati','o2','commerzbank','bmw2','tonline','bmw1','bmwx4','aokback','union','yelp','saturn','db'];
+    const order = this.props.caseKeys || ['ducati','o2','bmw2','tonline','bmw1','bmwx4','aokback','union','yelp','saturn','db'];
     for (let i = 0; i < raw.length; i++) raw[i] = tr(raw[i]);
     raw.sort((a, b) => order.indexOf(a.key) - order.indexOf(b.key));
     const cases = raw.map((c, i) => {
